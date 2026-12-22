@@ -17,7 +17,7 @@
     "lint:css": "stylelint '**/*.scss'"
   },
   "dependencies": {
-    "@babel/runtime": "~7.29.20",
+    "@babel/runtime": "~8.1.7",
     "@statisticsnorway/ssb-component-library": "~2.5.4",
     "bootstrap": "~5.3.9",
     "core-js": "~3.52.0",

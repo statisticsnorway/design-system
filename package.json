@@ -33,7 +33,7 @@
     "uuid": "~13.0.2"
   },
   "devDependencies": {
-    "@babel/cli": "~7.29.20",
+    "@babel/cli": "~8.1.7",
     "@babel/core": "~7.29.21",
     "@babel/preset-env": "~7.29.20",
     "@babel/preset-react": "~7.29.17",
